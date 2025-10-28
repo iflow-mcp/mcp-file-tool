@@ -1,13 +1,16 @@
 {
-  "name": "mcp-file",
+  "name": "@iflow-mcp/mcp-file-tool",
   "version": "1.0.0",
-  "main": "index.js",
+  "main": "src/index.js",
+  "bin": {
+    "mcp-file-tool": "src/index.js"
+  },
   "scripts": {
     "test": "echo \"Error: no test specified\" && exit 1"
   },
   "author": "",
   "license": "ISC",
-  "description": "",
+  "description": "A Model Context Protocol (MCP) server implementation providing file system operations through a standardized interface.",
   "dependencies": {
     "@modelcontextprotocol/sdk": "^1.6.0",
     "@sentry/node": "^9.2.0",
